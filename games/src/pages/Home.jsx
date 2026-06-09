@@ -4,9 +4,9 @@ import styles from './Home.module.less';
 
 const Home = () => {
   return (
-    <div className={styles.container}>
+    <main className={styles.container}>
       <h1 className={styles.title}>H5 游戏中心</h1>
-      <div className={styles.menu}>
+      <nav aria-label="游戏菜单" className={styles.menu}>
         <Link to="/shake" className={styles.linkButton}>
           进入“摇一摇”游戏
         </Link>
@@ -43,8 +43,8 @@ const Home = () => {
         <Link to="/photogift" className={`${styles.linkButton} ${styles.pinkButton}`}>
           进入“照片寻宝”游戏 (🎁)
         </Link>
-      </div>
-    </div>
+      </nav>
+    </main>
   );
 };
 
